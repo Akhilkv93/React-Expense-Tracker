@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  text-align: center;
+  padding: 30px;
+}
+input,select{
+  padding: 3px;
+  border-radius: 4px;
+  margin: 10px;
+}
+.submit{
+  background-color: rgb(133, 238, 133);
+  outline: none;
+  cursor: pointer;
+}

@@ -1,0 +1,30 @@
+.expense-table {
+  border-collapse: collapse;
+}
+tr,th,td{
+border: 1px solid black;
+}
+
+
+.expense-table th, 
+.expense-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #090909; 
+}
+
+
+.expense-table th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #070707; 
+  color: blueviolet;
+}
+.expense{
+    margin-top: 20px;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+}
+button{
+    cursor: pointer;
+}
